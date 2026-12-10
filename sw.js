@@ -1,5 +1,5 @@
 // Service worker: works offline after the first visit, and picks up new builds when online.
-const VERSION = "202612101810";
+const VERSION = "202612101910";
 const CACHE = "bdo-outlets-" + VERSION;
 const ASSETS = [
   "./",
