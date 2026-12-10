@@ -1,16 +1,16 @@
 // Service worker: works offline after the first visit, and picks up new builds when online.
-const VERSION = "202612101910";
+const VERSION = "202612101927";
 const CACHE = "bdo-outlets-" + VERSION;
 const ASSETS = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
-  "./icons/icon-192.png",
-  "./icons/icon-512.png",
-  "./icons/maskable-512.png",
-  "./icons/apple-touch-icon.png",
-  "./icons/favicon.png",
-  "./icons/logo.png",
+  "./icon-192.png",
+  "./icon-512.png",
+  "./maskable-512.png",
+  "./apple-touch-icon.png",
+  "./favicon.png",
+  "./logo.png",
 ];
 
 self.addEventListener("install", (e) => {
